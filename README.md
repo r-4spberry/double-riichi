@@ -1,0 +1,1 @@
+An attempt to research and make a 2-player riichi mahjong
